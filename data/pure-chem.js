@@ -1036,6 +1036,8 @@ window.COURSES["pure-chem"] = {
     video: { id: "1ZUg6ZC3ltA", title: "GCSE Chemistry: Addition polymers & polymerisation",
       think: "Draw the repeating unit of the polymer made from propene." },
     sims: [
+      { title: "Molecule Sandbox (sim by Ms Khoo)", source: "Sim", url: "https://scienceiskhool.github.io/organic-chem/moleculesandbox", embed: true,
+        task: "Build **propan-1-ol**, tap Duplicate, then move the –OH to the middle carbon to make **propan-2-ol**. Check the panel calls them **isomers**, then open **3D** to compare their shapes." },
       { title: "Molecule Diner (game by Ms Khoo)", source: "Game", url: "https://scienceiskhool.github.io/organic-chem/moleculediner", embed: true,
         task: "For each order, name the **homologous series** and check the general formula before you serve it." },
       { title: "PolymerCraft (game by Ms Khoo)", source: "Game", url: "https://scienceiskhool.github.io/polymer/polymercraft", embed: true,

@@ -1013,6 +1013,8 @@ window.COURSES["combined-chem"] = {
     video: { id: "CjmriZq5xRo", title: "GCSE Chemistry: Crude oil and fractional distillation",
       think: "Why do the smallest molecules collect at the top of the fractionating column?" },
     sims: [
+      { title: "Molecule Sandbox (sim by Ms Khoo)", source: "Sim", url: "https://scienceiskhool.github.io/organic-chem/moleculesandbox", embed: true,
+        task: "Build **ethane**, tap Duplicate, then double-tap the C–C bond of the copy to make **ethene**. How many H atoms were lost? Open **3D** and turn on Bond angles to compare the two shapes." },
       { title: "Molecule Diner (game by Ms Khoo)", source: "Game", url: "https://scienceiskhool.github.io/organic-chem/moleculediner", embed: true,
         task: "For each order, name the **homologous series** and check the general formula before you serve it." },
       { title: "PolymerCraft (game by Ms Khoo)", source: "Game", url: "https://scienceiskhool.github.io/polymer/polymercraft", embed: true,
